@@ -1,14 +1,13 @@
 {
   "name": "portfolio",
   "private": true,
-  "version": "1.4.1",
+  "version": "1.5.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    
     "deploy": "npm run deploy:patch",
     "deploy:patch": "npm version patch && git push origin main --follow-tags && npm run deploy:site",
     "deploy:minor": "npm version minor && git push origin main --follow-tags && npm run deploy:site",
