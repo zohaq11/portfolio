@@ -9,12 +9,13 @@ Designed to showcase my projects, skills, and experience through a unique intera
 
 ## ✨ Features
 
-- 🖥️**Interactive Desk UI:** Clickable objects linking to my GitHub, LinkedIn, Resume, and site pages.
-- 🎨**Pixel Art Design:** Icons are custom designed and match the color scheme.
-- 📱**Responsive Layout:** Works on desktops and adjusts on smaller screens.
+- 🖥️**Interactive Desk UI:** Clickable objects linking to GitHub, LinkedIn, Resume, and portfolio sections.
+- 🎨**Pixel Art Design:** Custom-designed pixel art assets and interactive elements.
+- 📱**Responsive Layout:** Adapts to different screen sizes and devices.
 - 🔗**React Router:** Client-side navigation for About and Contact pages.
-- 🤖**AI Chatbot:** Ask questions about my experience, skills, and projects
-- ⚡**Fully deployed:** Hosted via **GitHub Pages** and backend powered by **Vercel** serverless functions.
+- 🤖**AI Chatbot:** Ask questions about my experience, skills, and projects.
+- ⛏️**Interactive Inventory** Minecraft-inspired inventory interface showcasing skills and tools from past work experience.
+- ⚡**Full-Stack Deployment:** Frontend hosted on **GitHub Pages** with a serverless backend deployed through **Vercel**.
 
 ## 🧠 [AI Chatbot Integration](https://github.com/zohaq11/portfolio-api)
 
@@ -30,6 +31,13 @@ Designed to showcase my projects, skills, and experience through a unique intera
 - **Routing:** React Router DOM
 - **Backend (Chatbot):** Node.js serverless functions + OpenAI API (via Vercel)
 - **Deployment:** GitHub Pages (frontend) + Vercel (backend)
+
+## 🔄 Version Control & Deployment
+
+- **Semantic Versioning:** Maintains version history using Git tags and npm package versions.
+- **Automated Releases:** Supports patch, minor, and major version increments through npm scripts.
+- **Deployment:** Builds and deploys the frontend to GitHub Pages through an npm deployment workflow.
+- **Version History:** Tracks development milestones and releases through Git.
 
 ## 🧩 Architecture
 
