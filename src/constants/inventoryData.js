@@ -111,6 +111,14 @@ const mainItems = [
     row: 1,
     column: 2
   },
+  {
+  id: "powershell",
+  title: "PowerShell",
+  category: "Tool",
+  description: "Used PowerShell scripts in application deployment workflows.",
+  row: 1,
+  column: 3
+  },
   // ROW 3 - projects and experience
   { 
     id: "training",
@@ -136,6 +144,22 @@ const mainItems = [
     row: 2,
     column: 2
   },
+  {
+    id: "collaboration",
+    title: "Collaboration",
+    category: "Experience",
+    description: "Worked with both technical teammates and operational stakeholders.",
+    row: 2,
+    column: 3
+  },
+  {
+    id: "legacy",
+    title: "Legacy Systems",
+    category: "Experience",
+    description: "Improved and maintained existing enterprise applications and workflows.",
+    row: 2,
+    column: 4
+  },
     
   // {
   //   id: "security",
@@ -150,18 +174,6 @@ const mainItems = [
   //   description: "Worked with SQL Server stored procedures and database logic."
   // },
   // {
-  //   id: "powershell",
-  //   title: "PowerShell",
-  //   category: "Skill",
-  //   description: "Used PowerShell scripts in application deployment workflows."
-  // },
-  // {
-  //   id: "legacy",
-  //   title: "Legacy Systems",
-  //   category: "Experience",
-  //   description: "Improved and maintained existing enterprise applications and workflows."
-  // },
-  // {
   //   id: "request-management",
   //   title: "Request Management",
   //   category: "Project",
@@ -172,12 +184,6 @@ const mainItems = [
   //   title: "Deployment Workflow",
   //   category: "Project",
   //   description: "Worked with Maven packaging, transferring application files and PowerShell deployment scripts."
-  // },
-    // {
-  //   id: "collaboration",
-  //   title: "Collaboration",
-  //   category: "Experience",
-  //   description: "Worked with technical teammates and operational stakeholders."
   // },
   // {
   //   id: "debugging",
@@ -234,6 +240,14 @@ const equippedItems = [
     description: "Traditional Inuit deep fried bread. A staple during site visits.",
     row: 3,
     column: 4
+  },
+  {
+    id: "cake",
+    title: "Carrot Cake",
+    category: "Other",
+    description: "The best dessert at camp. Every slice significantly improves a rotation.",
+    row: 3,
+    column: 5
   }
 ];
 
